@@ -1,0 +1,6 @@
+@youtube_automation_backend_HostAddress = http://localhost:5160
+
+GET {{youtube_automation_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
